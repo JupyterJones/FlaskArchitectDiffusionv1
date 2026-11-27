@@ -18,6 +18,16 @@ A lightweight, high-performance web interface for Stable Diffusion built on Hugg
 
 ---
 
+## 📺 Video Walkthrough & Audio Demo
+
+Watch the complete installation, configuration, and CPU generation walkthrough with sound:
+
+[![FlaskArchitectDiffusionv1 Installation and Walkthrough](https://img.youtube.com/vi/PLGj-rUcvxE/maxresdefault.jpg)](https://www.youtube.com/watch?v=PLGj-rUcvxE)
+
+*(Click the thumbnail above to play the video on YouTube)*
+
+---
+
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
