@@ -40,6 +40,7 @@ USE_ATTENTION_SLICING = True
 SCAN_TTL_SECS = 60
 
 # Model directories to scan
+# Set this path to match your location
 MODEL_PATHS = [
     "/media/jack/USB_USBSSD/models/checkpoints",
     os.path.join(BASE_DIR, "models", "checkpoints"),
