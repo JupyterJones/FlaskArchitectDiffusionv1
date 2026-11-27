@@ -22,7 +22,7 @@ A lightweight, high-performance web interface for Stable Diffusion built on Hugg
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/FlaskArchitectDiffusionv1.git
+git clone https://github.com/JupyterJones/FlaskArchitectDiffusionv1.git
 cd FlaskArchitectDiffusionv1
 ```
 
